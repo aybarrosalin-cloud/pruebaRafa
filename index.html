@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Chocolatería · Chocolate artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Manchas de color del fondo -->
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+    <div class="blob blob-3" aria-hidden="true"></div>
+    <div class="blob blob-4" aria-hidden="true"></div>
+
+    <div class="container">
+
+      <!-- Navegación -->
+      <header class="navbar glass">
+        <a href="#inicio" class="logo">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <ellipse cx="16" cy="16" rx="9" ry="13" transform="rotate(30 16 16)"></ellipse>
+            <path d="M10 25c4-4 8-14 12-18"></path>
+          </svg>
+          La Chocolatería
+        </a>
+        <nav class="nav-links" aria-label="Principal">
+          <a href="#productos">Productos</a>
+          <a href="#proceso">Proceso</a>
+          <a href="#pedido" class="btn btn-primary">Pedir ahora</a>
+        </nav>
+      </header>
+
+      <main>
+        <!-- Portada -->
+        <section id="inicio" class="hero">
+          <div class="hero-text">
+            <span class="badge">Bean to bar · Hecho a mano</span>
+            <h1>Chocolate artesanal, hecho con calma</h1>
+            <p>Del grano a la tableta: cacao seleccionado, tostado y moldeado a mano en pequeños lotes.</p>
+            <div class="hero-actions">
+              <a href="#productos" class="btn btn-primary btn-lg">
+                Ver catálogo
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+              </a>
+              <a href="#pedido" class="btn btn-glass btn-lg">Hacer un pedido</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card glass">
+              <svg width="230" height="290" viewBox="0 0 240 300" role="img" aria-label="Tableta de chocolate con envoltura lila">
+                <rect x="10" y="10" width="220" height="280" rx="18" fill="#6b4434"></rect>
+                <g fill="#7f5442" stroke="#5a3829" stroke-width="2">
+                  <rect x="24" y="24" width="56" height="56" rx="9"></rect>
+                  <rect x="92" y="24" width="56" height="56" rx="9"></rect>
+                  <rect x="160" y="24" width="56" height="56" rx="9"></rect>
+                  <rect x="24" y="92" width="56" height="56" rx="9"></rect>
+                  <rect x="92" y="92" width="56" height="56" rx="9"></rect>
+                  <rect x="160" y="92" width="56" height="56" rx="9"></rect>
+                </g>
+                <polygon points="4,176 30,164 60,178 90,166 120,180 150,166 180,178 210,164 236,176 236,296 4,296" fill="#cbb8f2"></polygon>
+                <rect x="40" y="206" width="160" height="62" rx="14" fill="#ffffff" opacity="0.85"></rect>
+                <text x="120" y="246" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="30" font-weight="600" fill="#5a3f96">70% cacao</text>
+              </svg>
+              <div class="chip chip-top">Lotes pequeños</div>
+              <div class="chip chip-bottom">Moldeado a mano</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Productos -->
+        <section id="productos" class="section">
+          <div class="section-header">
+            <h2>Nuestros favoritos</h2>
+            <p>Una selección para empezar a antojarte.</p>
+          </div>
+
+          <div class="products">
+            <article class="product-card glass">
+              <!-- Cambia este div por: <img class="product-img" src="img/tableta.jpg" alt="Tableta 70% cacao"> -->
+              <div class="product-img tint-lila">Foto: Tableta 70%</div>
+              <div class="product-info">
+                <h3>Tableta 70% cacao</h3>
+                <p>Intensa y aromática, para quienes aman el chocolate oscuro.</p>
+              </div>
+              <div class="product-footer">
+                <span class="price">[PRECIO]</span>
+                <button type="button" class="btn btn-primary">Agregar</button>
+              </div>
+            </article>
+
+            <article class="product-card glass">
+              <div class="product-img tint-rosa">Foto: Bombones</div>
+              <div class="product-info">
+                <h3>Bombones surtidos</h3>
+                <p>Una cajita bonita para regalar o regalarte.</p>
+              </div>
+              <div class="product-footer">
+                <span class="price">[PRECIO]</span>
+                <button type="button" class="btn btn-primary">Agregar</button>
+              </div>
+            </article>
+
+            <article class="product-card glass">
+              <div class="product-img tint-azul">Foto: Chocolate con leche</div>
+              <div class="product-info">
+                <h3>Chocolate con leche</h3>
+                <p>Suave y cremoso, el clásico que nunca falla.</p>
+              </div>
+              <div class="product-footer">
+                <span class="price">[PRECIO]</span>
+                <button type="button" class="btn btn-primary">Agregar</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Proceso -->
+        <section id="proceso" class="section">
+          <div class="section-header">
+            <h2>Del grano a tu mesa</h2>
+            <p>Cuidamos cada paso para que cada pedacito sepa a cacao de verdad.</p>
+          </div>
+
+          <div class="steps">
+            <div class="step glass">
+              <span class="step-num">1</span>
+              <h3>Seleccionamos</h3>
+              <p>Elegimos granos de cacao con buen aroma y origen conocido.</p>
+            </div>
+            <div class="step glass">
+              <span class="step-num">2</span>
+              <h3>Tostamos y molemos</h3>
+              <p>Despacio, para sacar lo mejor de cada lote.</p>
+            </div>
+            <div class="step glass">
+              <span class="step-num">3</span>
+              <h3>Templamos</h3>
+              <p>Para lograr ese brillo y ese crujido al partirlo.</p>
+            </div>
+            <div class="step glass">
+              <span class="step-num">4</span>
+              <h3>Empacamos</h3>
+              <p>Con cariño, listo para recoger o regalar.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Pedido -->
+        <section id="pedido" class="section">
+          <div class="order-card glass">
+            <div class="order-text">
+              <h2>¿Se te antojó?</h2>
+              <p>Déjanos tus datos y te escribimos para preparar tu pedido.</p>
+            </div>
+            <form class="order-form">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+              <label for="correo">Correo</label>
+              <input id="correo" name="correo" type="email" placeholder="tucorreo@ejemplo.com" required>
+              <button type="submit" class="btn btn-primary">Enviar pedido</button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>© 2026 La Chocolatería · Hecho a mano</span>
+        <span>Instagram: [TU USUARIO]</span>
+      </footer>
+
+    </div>
+  </div>
+</body>
+</html>
