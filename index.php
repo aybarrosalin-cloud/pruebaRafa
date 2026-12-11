@@ -1,9 +1,11 @@
 <?php
 // ---------- Configuración de la conexión ----------
-$host = '9ogux8.h.filess.io';
-$db   = 'Chocolateria_southernweod';
-$user = 'Chocolateria_southernwed';
-$pass = 'b215bc758e71231000340e86dfac7c3d173ee88b';
+PGHOST='ep-holy-union-b4jm3ttt-pooler.c-6.us-east-2.aws.neon.tech'
+PGDATABASE='neondb'
+PGUSER='neondb_owner'
+PGPASSWORD='npg_Wj39PKngJupl'
+PGSSLMODE='require'
+PGCHANNELBINDING='require'
 
 $mensaje = '';
 $error   = '';
